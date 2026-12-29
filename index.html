@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA | منصة تداول العملات الرقمية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#home" class="logo">NEX<span>ORA</span></a>
+        <nav class="nav-links">
+            <a href="#home">الرئيسية</a>
+            <a href="#markets">الأسواق</a>
+            <a href="#presale">الاكتتاب المسبق</a>
+            <a href="#features">المميزات</a>
+            <a href="#about">من نحن</a>
+        </nav>
+        <div class="nav-buttons">
+            <button class="login-btn" id="loginBtn">تسجيل الدخول</button>
+            <button class="login-btn" id="logoutBtn" style="display: none;">تسجيل الخروج</button>
+            <button class="signup-btn">ابدأ الآن ↗</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">✦ مستقبل التمويل الرقمي</div>
+            <h1>تداول بذكاء أكبر.<br>استثمر في <span>المستقبل.</span></h1>
+            <p>اكتشف الجيل الجديد من الأصول الرقمية. تداول العملات الرقمية واستفد من فرص حصرية للاستثمار المبكر في المشاريع الرقمية.</p>
+            <div class="hero-buttons">
+                <button class="primary-btn">ابدأ التداول ↗</button>
+                <button class="secondary-btn">استكشف الاكتتابات المسبقة</button>
+            </div>
+            <div class="hero-stats">
+                <div><h3>$2.4B+</h3><p>حجم التداول</p></div>
+                <div><h3>150K+</h3><p>المستخدمون النشطون</p></div>
+                <div><h3>120+</h3><p>الأصول الرقمية</p></div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="visual-card">
+                <div class="card-header">
+                    <span>نظرة عامة على المحفظة</span>
+                    <span class="live-status">● عرض تجريبي مباشر</span>
+                </div>
+                <h2>$24,850.60</h2>
+                <p class="profit">+12.84% هذا الشهر</p>
+                <div class="chart"><div class="chart-line"></div></div>
+                <div class="coin-list">
+                    <div class="coin"><span>₿ Bitcoin</span><strong>$67,420</strong></div>
+                    <div class="coin"><span>Ξ Ethereum</span><strong>$3,520</strong></div>
+                    <div class="coin"><span>◎ Solana</span><strong>$182.40</strong></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="markets" id="markets">
+        <div class="section-heading">
+            <span>نظرة عامة على السوق</span>
+            <h2>استكشف أسواق العملات الرقمية</h2>
+            <p>اكتشف الأصول الرقمية الشائعة وتابع أداءها في السوق.</p>
+        </div>
+        <div class="market-grid">
+            <div class="market-card"><span>₿ Bitcoin</span><h3>$67,420</h3><p class="positive">+2.45%</p></div>
+            <div class="market-card"><span>Ξ Ethereum</span><h3>$3,520</h3><p class="positive">+1.82%</p></div>
+            <div class="market-card"><span>◎ Solana</span><h3>$182.40</h3><p class="negative">-0.85%</p></div>
+            <div class="market-card"><span>✕ XRP</span><h3>$0.62</h3><p class="positive">+3.12%</p></div>
+        </div>
+    </section>
+
+    <section class="presale" id="presale">
+        <div class="section-heading">
+            <span>وصول مبكر</span>
+            <h2>اكتشف فرصًا جديدة</h2>
+            <p>استكشف إطلاقات العملات القادمة ومشروعات الأصول الرقمية في مراحلها المبكرة.</p>
+        </div>
+        <div class="presale-grid">
+            <div class="presale-card">
+                <div class="token-icon">N</div>
+                <span class="token-status">قريبًا</span>
+                <h3>Open Ai</h3>
+                <p>منظومة رقمية من الجيل الجديد.</p>
+                <div class="token-info"><span>سعر العملة</span><strong>$0.025</strong></div>
+                <div class="token-info"><span>الهدف</span><strong>$500,000</strong></div>
+                <button class="presale-btn">استكشف المشروع ↗</button>
+            </div>
+            <div class="presale-card">
+                <div class="token-icon purple">A</div>
+                <span class="token-status active">نشط</span>
+                <h3>Alpha Coin</h3>
+                <p>نبني مستقبل الويب 3.</p>
+                <div class="token-info"><span>سعر العملة</span><strong>$0.045</strong></div>
+                <div class="token-info"><span>الهدف</span><strong>$750,000</strong></div>
+                <button class="presale-btn">استكشف المشروع ↗</button>
+            </div>
+            <div class="presale-card">
+                <div class="token-icon orange">Z</div>
+                <span class="token-status">قريبًا</span>
+                <h3>Zenith Token</h3>
+                <p>تقنيات بلوكتشين مبتكرة.</p>
+                <div class="token-info"><span>سعر العملة</span><strong>$0.018</strong></div>
+                <div class="token-info"><span>الهدف</span><strong>$300,000</strong></div>
+                <button class="presale-btn">استكشف المشروع ↗</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="section-heading">
+            <span>لماذا NEXORA</span>
+            <h2>كل ما تحتاج إليه في منصة واحدة</h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card"><div class="feature-icon">↗</div><h3>تداول ذكي</h3><p>ادخل إلى أسواق الأصول الرقمية عبر تجربة تداول سهلة.</p></div>
+            <div class="feature-card"><div class="feature-icon">◈</div><h3>المحفظة الرقمية</h3><p>أدر محفظتك من الأصول الرقمية من مكان واحد.</p></div>
+            <div class="feature-card"><div class="feature-icon">✦</div><h3>وصول مبكر</h3><p>اكتشف مشروعات العملات القادمة وفرص الاكتتاب المسبق.</p></div>
+            <div class="feature-card"><div class="feature-icon">⬡</div><h3>الأمان أولًا</h3><p>صُممت المنصة مع التركيز على الأمان وحماية الحساب.</p></div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="section-heading">
+            <span>من نحن</span>
+            <h2>مرحبًا بك في NEXORA</h2>
+            <p>نسعى إلى تقديم تجربة متطورة في عالم التداول الرقمي، من خلال منصة تجمع بين التكنولوجيا وسهولة الاستخدام.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#home" class="logo">NEX<span>ORA</span></a>
+                <p>منصتك المتكاملة لتداول العملات الرقمية واستكشاف فرص الاستثمار الرقمي.</p>
+            </div>
+            <div class="footer-links">
+                <h3>روابط سريعة</h3>
+                <a href="#home">الرئيسية</a>
+                <a href="#markets">الأسواق</a>
+                <a href="#presale">الاكتتابات</a>
+                <a href="#features">المميزات</a>
+            </div>
+            <div class="footer-links">
+                <h3>الدعم</h3>
+                <a href="#">مركز المساعدة</a>
+                <a href="#">تواصل معنا</a>
+                <a href="#">سياسة الخصوصية</a>
+                <a href="#">الشروط والأحكام</a>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 NEXORA. جميع الحقوق محفوظة.</div>
+    </footer>
+
+    <div class="modal-overlay" id="loginOverlay">
+        <div class="modal-box">
+            <button class="close-modal" id="closeLogin">×</button>
+            <h2>مرحبًا بعودتك</h2>
+            <p>سجل الدخول للوصول إلى حسابك</p>
+            <form id="loginForm">
+                <label>البريد الإلكتروني</label>
+                <input type="email" id="loginEmail" placeholder="أدخل بريدك الإلكتروني" required>
+                <label>كلمة المرور</label>
+                <input type="password" id="loginPassword" placeholder="أدخل كلمة المرور" required>
+                <button type="submit" class="primary-btn">تسجيل الدخول</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="tradingDashboard" class="dashboard-screen hidden">
+
+        <header class="dashboard-topbar">
+            <a href="#" class="logo">NEX<span>ORA</span></a>
+            <div class="topbar-balance">
+                <span>إجمالي الرصيد</span>
+                <strong id="topbarBalance">$10,000.00</strong>
+            </div>
+            <div class="topbar-actions">
+                <button class="deposit-btn" data-page="deposit">+ إيداع</button>
+                <div class="user-avatar" id="userAvatar">م</div>
+                <button id="dashboardLogoutBtn">تسجيل الخروج</button>
+                <button id="toggleSidebarBtn" class="menu-toggle-btn">☰</button>
+            </div>
+        </header>
+
+        <div class="dashboard-layout">
+
+            <aside class="dashboard-sidebar" id="dashboardSidebar">
+                <button id="closeSidebarBtn" class="close-sidebar-btn">×</button>
+
+                <div class="sidebar-user">
+                    <div class="user-avatar" id="sidebarAvatar">م</div>
+                    <div>
+                        <h3 id="sidebarUserName">مرحبًا بك</h3>
+                        <span>حساب المستخدم</span>
+                    </div>
+                </div>
+
+                <nav class="sidebar-menu">
+                    <p class="sidebar-title">القائمة الرئيسية</p>
+                    <button class="sidebar-link active" data-page="overview"><span>⌂</span> الرئيسية</button>
+                    <button class="sidebar-link" data-page="trading"><span>↗</span> التداول</button>
+                    <button class="sidebar-link" data-page="dashboardMarkets"><span>◈</span> الأسواق</button>
+                    <button class="sidebar-link" data-page="wallet"><span>▣</span> المحفظة</button>
+                    <button class="sidebar-link" data-page="deposit"><span>＋</span> الإيداع</button>
+                    <button class="sidebar-link" data-page="withdraw"><span>↙</span> السحب</button>
+
+                    <p class="sidebar-title">الاستثمار</p>
+                    <button class="sidebar-link" data-page="dashboardPresale"><span>✦</span> الاكتتابات المسبقة</button>
+                    <button class="sidebar-link" data-page="transactions"><span>↔</span> سجل المعاملات</button>
+
+                    <p class="sidebar-title">الحساب</p>
+                    <button class="sidebar-link" data-page="profile"><span>◉</span> الملف الشخصي</button>
+                    <button class="sidebar-link" data-page="support"><span>؟</span> الدعم الفني</button>
+                </nav>
+            </aside>
+
+            <main class="dashboard-main">
+
+                <section class="dashboard-page active" id="overview">
+                    <div class="dashboard-heading">
+                        <div>
+                            <h1>لوحة التحكم</h1>
+                            <p>تابع حسابك واستثماراتك من مكان واحد.</p>
+                        </div>
+                    </div>
+
+                    <div class="balance-grid">
+                        <div class="balance-card"><span>إجمالي الرصيد</span><h2 id="overviewTotal">$2,000.00</h2><p>إجمالي قيمة الأصول</p></div>
+                        <div class="balance-card"><span>الرصيد المتاح</span><h2 id="overviewAvailable">$2,000.00</h2><p>متاح للتداول</p></div>
+                        <div class="balance-card"><span>إجمالي الأرباح</span><h2 id="overviewProfit" class="positive">$0.00</h2><p>الأرباح</p></div>
+                        <div class="balance-card"><span>رأس المال</span><h2>$10,000.00</h2><p>سعر الشراء</p></div>
+                    </div>
+
+                    <div class="dashboard-actions">
+                        <button data-page="deposit">＋ إيداع الأموال</button>
+                        <button data-page="withdraw">↙ سحب الأموال</button>
+                        <button data-page="trading">↗ ابدأ التداول</button>
+                    </div>
+
+                    <div class="dashboard-box">
+                        <h2>آخر المعاملات</h2>
+                        <table class="dashboard-table">
+                            <thead><tr><th>العملية</th><th>التاريخ</th><th>المبلغ</th><th>الحالة</th></tr></thead>
+                            <tbody>
+                                <tr><td>إيداع</td><td>23/12/2026</td><td>+$10,000</td><td>مكتمل</td></tr>
+                                <tr><td>Open Ai</td><td>23/12/2026</td><td>-$10,000</td><td>مكتمل</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="dashboard-page" id="trading">
+                    <div class="dashboard-heading">
+                        <h1>التداول</h1>
+                        <p>تداول العملات الرقمية من خلال منصتنا.</p>
+                    </div>
+                    <div class="trading-container">
+                        <div class="chart-section">
+                            <h2>الذهب / الدولار (XAUUSD)</h2>
+                            <div id="tradingview_gold" style="height: 420px; width: 100%;"></div>
+                        </div>
+                        <div class="trade-panel">
+                            <h2>تنفيذ صفقة</h2>
+                            <div class="trade-buttons">
+                                <button class="buy-btn">شراء</button>
+                                <button class="sell-btn">بيع</button>
+                            </div>
+                            <label>العملة</label>
+                            <select>
+                                <option>Bitcoin (BTC)</option>
+                                <option>Ethereum (ETH)</option>
+                                <option>Solana (SOL)</option>
+                            </select>
+                            <label>المبلغ</label>
+                            <input type="number" placeholder="أدخل المبلغ">
+                            <button class="primary-btn">تنفيذ الصفقة</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="dashboard-page" id="dashboardMarkets">
+                    <h1>الأسواق الرقمية</h1>
+                    <p>تابع أسعار العملات الرقمية.</p>
+                    <div class="dashboard-box">
+                        <table class="dashboard-table">
+                            <thead><tr><th>#</th><th>العملة</th><th>السعر</th><th>التغيير 24 ساعة</th><th>حجم 24 ساعة</th><th>القيمة السوقية</th></tr></thead>
+                            <tbody id="marketsTableBody">
+                                <tr><td>1</td><td><strong>Bitcoin</strong> <span style="color:#929bad;">BTC</span></td><td>$67,420</td><td class="positive">+2.45%</td><td>$42.5B</td><td>$1.33T</td></tr>
+                                <tr><td>2</td><td><strong>Ethereum</strong> <span style="color:#929bad;">ETH</span></td><td>$3,520</td><td class="positive">+1.82%</td><td>$18.2B</td><td>$423.1B</td></tr>
+                                <tr><td>3</td><td><strong>BNB</strong> <span style="color:#929bad;">BNB</span></td><td>$612.40</td><td class="positive">+0.94%</td><td>$2.1B</td><td>$91.3B</td></tr>
+                                <tr><td>4</td><td><strong>Solana</strong> <span style="color:#929bad;">SOL</span></td><td>$182.40</td><td class="negative">-0.85%</td><td>$4.8B</td><td>$84.2B</td></tr>
+                                <tr><td>5</td><td><strong>XRP</strong> <span style="color:#929bad;">XRP</span></td><td>$0.62</td><td class="positive">+3.12%</td><td>$1.9B</td><td>$33.8B</td></tr>
+                                <tr><td>6</td><td><strong>Cardano</strong> <span style="color:#929bad;">ADA</span></td><td>$0.58</td><td class="positive">+1.23%</td><td>$890M</td><td>$20.5B</td></tr>
+                                <tr><td>7</td><td><strong>Dogecoin</strong> <span style="color:#929bad;">DOGE</span></td><td>$0.14</td><td class="negative">-1.45%</td><td>$1.2B</td><td>$19.8B</td></tr>
+                                <tr><td>8</td><td><strong>Polkadot</strong> <span style="color:#929bad;">DOT</span></td><td>$7.82</td><td class="positive">+0.67%</td><td>$420M</td><td>$10.2B</td></tr>
+                                <tr><td>9</td><td><strong>Chainlink</strong> <span style="color:#929bad;">LINK</span></td><td>$18.45</td><td class="positive">+2.11%</td><td>$680M</td><td>$10.8B</td></tr>
+                                <tr><td>10</td><td><strong>Polygon</strong> <span style="color:#929bad;">MATIC</span></td><td>$0.82</td><td class="negative">-0.52%</td><td>$510M</td><td>$8.1B</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="dashboard-page" id="wallet">
+                    <h1>المحفظة الرقمية</h1>
+                    <div class="balance-grid">
+                        <div class="balance-card"><span>إجمالي قيمة المحفظة</span><h2 id="walletTotalValue">$2,000.00</h2><p>القيمة الحالية</p></div>
+                        <div class="balance-card"><span>سعر العملة الحالي</span><h2 id="walletCurrentPrice">$1.00</h2><p id="walletPriceChange" class="positive">+0.00%</p></div>
+                        <div class="balance-card"><span>الكمية</span><h2>10,000</h2><p>Open Ai</p></div>
+                        <div class="balance-card"><span>رأس المال</span><h2>$10,000.00</h2><p>سعر الشراء</p></div>
+                    </div>
+                    <div class="dashboard-actions">
+                        <button data-page="deposit">إيداع</button>
+                        <button data-page="withdraw">سحب</button>
+                    </div>
+                    <div class="dashboard-box">
+                        <h2>الأصول الرقمية</h2>
+                        <table class="dashboard-table">
+                            <thead><tr><th>الأصل</th><th>الكمية</th><th>سعر الشراء</th><th>السعر الحالي</th><th>القيمة الحالية</th><th>الربح / الخسارة</th></tr></thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong> Open Ai</strong></td>
+                                    <td>2,000</td>
+                                    <td>$1.00</td>
+                                    <td id="walletRowPrice">$1.00</td>
+                                    <td id="walletRowValue">$2,000.00</td>
+                                    <td id="walletRowProfit" class="positive">$0.00 (+0.00%)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="dashboard-page" id="deposit">
+                    <h1>إيداع الأموال</h1>
+                    <p>قم بالتحويل البنكي إلى الحساب التالي ثم أكد عملية الإيداع.</p>
+                    <div class="dashboard-box">
+                        <h2>بيانات الشركة</h2>
+                        <table class="dashboard-table">
+                            <tbody>
+                                <tr><td>اسم الشركة</td><td><strong>NEXORA Digital Assets Ltd.</strong></td></tr>
+                                <tr><td>الاسم التجاري</td><td>مؤسسة نوف محمد العمراني</td></tr>
+                                <tr><td>الدولة</td><td>المملكة العربية السعودية</td></tr>
+                                <tr><td>البريد الإلكتروني</td><td>support@nexora.com</td></tr>
+                                <tr><td>رقم التواصل</td><td>+966574010685</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="dashboard-box">
+                        <h2>بيانات الحساب البنكي للإيداع</h2>
+                        <table class="dashboard-table">
+                            <tbody>
+                                <tr><td>اسم صاحب الحساب</td><td><strong>مؤسسة نوف محمد العمراني</strong></td></tr>
+                                <tr><td>رقم الحساب (IBAN)</td><td dir="ltr" style="font-family: monospace;"><strong>SA6880000224608016114829</strong></td></tr>
+                                <tr><td>البنك</td><td>البنك الأهلي السعودي (SNB)</td></tr>
+                                <tr><td>العملة</td><td>الريال السعودي (SAR)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="dashboard-box">
+                        <h2>تأكيد عملية الإيداع</h2>
+                        <label>مبلغ الإيداع (بالدولار)</label>
+                        <input type="number" id="depositAmount" placeholder="أدخل المبلغ">
+                        <label>رقم العملية / المرجع</label>
+                        <input type="text" id="depositReference" placeholder="أدخل رقم التحويل">
+                        <label>ملاحظات (اختياري)</label>
+                        <textarea id="depositNotes" placeholder="أي تفاصيل إضافية"></textarea>
+                        <button class="primary-btn" id="confirmDepositBtn">تأكيد الإيداع</button>
+                    </div>
+                </section>
+
+                <section class="dashboard-page" id="withdraw">
+                    <h1>سحب الأموال</h1>
+                    <div class="dashboard-box">
+                        <p>الرصيد المتاح: <span id="withdrawAvailable">$2,000.00</span></p>
+                        <label>مبلغ السحب</label>
+                        <input type="number" placeholder="أدخل المبلغ">
+                        <label>بيانات الحساب البنكي</label>
+                        <input type="text" placeholder="رقم الحساب">
+                        <button class="primary-btn">طلب السحب</button>
+                    </div>
+                </section>
+
+                <section class="dashboard-page" id="dashboardPresale">
+                    <h1>الاكتتابات المسبقة</h1>
+                    <p>اكتشف المشروعات الرقمية الجديدة.</p>
+                    <div class="presale-grid">
+                        <div class="presale-card">
+                            <h3>Open Ai Token</h3>
+                            <p>السعر: $0.025</p>
+                            <button class="presale-btn" data-token="nexora">عرض المشروع</button>
+                        </div>
+                        <div class="presale-card">
+                            <h3>Alpha Coin</h3>
+                            <p>السعر: $0.045</p>
+                            <button class="presale-btn" data-token="alpha">عرض المشروع</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="dashboard-page" id="presaleDetails">
+                    <button class="signup-back-btn" id="backToPresale" style="width: auto; margin-bottom: 20px;">→ رجوع للاكتتابات</button>
+                    <div id="presaleDetailsContent"></div>
+                </section>
+
+                <section class="dashboard-page" id="transactions">
+                    <h1>سجل المعاملات</h1>
+                    <div class="dashboard-box">
+                        <table class="dashboard-table">
+                            <thead><tr><th>نوع العملية</th><th>المبلغ</th><th>التاريخ</th><th>الحالة</th></tr></thead>
+                            <tbody>
+                                <tr><td>إيداع</td><td>$2,000.00</td><td>16/12/2026</td><td>مكتمل</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="dashboard-page" id="profile">
+                    <h1>الملف الشخصي</h1>
+                    <div class="dashboard-box">
+                        <label>الاسم</label>
+                        <input type="text" id="profileName" placeholder="اسم المستخدم">
+                        <label>البريد الإلكتروني</label>
+                        <input type="email" id="profileEmail" placeholder="البريد الإلكتروني" readonly>
+                        <label>رقم الهاتف</label>
+                        <input type="tel" id="profilePhone" placeholder="رقم الهاتف">
+                        <button class="primary-btn">حفظ التعديلات</button>
+                    </div>
+                </section>
+
+                <section class="dashboard-page" id="support">
+                    <h1>الدعم الفني</h1>
+                    <div class="dashboard-box">
+                        <p>نحن هنا لمساعدتك.</p>
+                        <p><strong>رقم التواصل:</strong> <span style="direction: ltr; display: inline-block;">+966574010685</span></p>
+                        <label>موضوع الرسالة</label>
+                        <input type="text" placeholder="موضوع الرسالة">
+                        <label>تفاصيل المشكلة</label>
+                        <textarea placeholder="اكتب رسالتك هنا"></textarea>
+                        <button class="primary-btn">إرسال الرسالة</button>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+    </div>
+
+    <script src="https://s3.tradingview.com/tv.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
