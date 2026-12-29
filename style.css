@@ -1274,3 +1274,18 @@ body.dashboard-mode > .footer {
         font-size: 20px;
     }
 }
+
+   .nav-buttons {
+        display: flex;
+        gap: 8px;
+        margin-right: auto;
+    }
+
+    .nav-buttons .signup-btn {
+        display: none;
+    }
+
+    .nav-buttons .login-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
